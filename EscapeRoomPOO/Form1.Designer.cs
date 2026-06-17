@@ -57,13 +57,17 @@
             lblSubtitulo.Size = new Size(233, 25);
             lblSubtitulo.TabIndex = 1;
             lblSubtitulo.Text = "EL ULTIMO DESAFIO.";
+            lblSubtitulo.Click += lblSubtitulo_Click;
             // 
             // lblHistoria
             // 
             lblHistoria.AutoSize = true;
-            lblHistoria.Location = new Point(222, 234);
+            lblHistoria.BackColor = Color.SaddleBrown;
+            lblHistoria.Font = new Font("Lucida Calligraphy", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblHistoria.ForeColor = Color.NavajoWhite;
+            lblHistoria.Location = new Point(134, 240);
             lblHistoria.Name = "lblHistoria";
-            lblHistoria.Size = new Size(838, 200);
+            lblHistoria.Size = new Size(1004, 200);
             lblHistoria.TabIndex = 2;
             lblHistoria.Text = resources.GetString("lblHistoria.Text");
             // 

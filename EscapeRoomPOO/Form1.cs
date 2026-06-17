@@ -10,22 +10,26 @@ namespace EscapeRoomPOO
         private void btnInicio_Click(object sender, EventArgs e)
         {
             FormDesafio desafio = new FormDesafio();
-            desafio.ShowDialog();
-            this.Close();
-
+            desafio.Show();
+            this.Hide();
         }
 
         private void btnSalida_Click(object sender, EventArgs e)
         {
             DialogResult resultado = MessageBox.Show(
-        "¿Está seguro de que desea salir? Se perderá todo su progreso no guardado.",
-        "Confirmar Salida",
-        MessageBoxButtons.YesNo,
-        MessageBoxIcon.Warning);
+                GameTexts.T("msg.exit_confirm"),
+                GameTexts.T("title.confirm_exit"),
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Warning);
+
             if (resultado == DialogResult.Yes)
             {
-                Application.Exit(); 
+                Application.Exit();
             }
+        }
+
+        private void lblSubtitulo_Click(object sender, EventArgs e)
+        {
         }
     }
 }
